@@ -9,7 +9,7 @@
     <link rel="icon" type="image/png" href="./assets/logo.png?v=2">
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css?v=3">
+    <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
 
@@ -20,7 +20,13 @@
             <img src="assets/logo.png" alt="SoftConf Logo" class="header-logo-img">
         </a>
 
-        <nav class="nav-links">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="nav-links">
             <a href="#past-events">Events</a>
             <a href="#services">Services</a>
             <a href="#team">Team</a>
@@ -35,7 +41,7 @@
 
 <section id="hero">
     <div class="hero-content fade-in">
-        <h1>Connecting the Global <span>Tech Community</span></h1>
+        <h1>Connecting the Global<br><span>Tech Community</span></h1>
         <p>Bringing together experts, enthusiasts, and learners through world-class conferences since 2016.</p>
         <div class="hero-buttons">
             <a href="#events" class="btn btn-primary">Upcoming Events</a>
@@ -104,9 +110,9 @@
             <div class="card">
                 <img src="./assets/images/homepage/voxxed-upcoming.jpg" alt="Voxxed Days Thessaloniki 2027">
                 <div class="card-body">
-                    <span>Dates Pending (2027) | Vellidis Congress Centre, Thessaloniki</span>
+                    <span>October 21-23, 2027 | Vellidis Congress Centre, Thessaloniki</span>
                     <h3>Voxxed Days Thessaloniki 2027</h3>
-                    <p>Following our historic 10-year anniversary milestone, the largest tech gathering in Northern Greece is gearing up for its next chapter. Stay tuned as we finalize the new dates!</p>
+                    <p>Following our historic 10-year anniversary milestone, the largest tech gathering in Northern Greece returns for an expanded three-day edition. Expect top-tier speakers, 750+ attendees, and deep technical sessions.</p>
                     <a href="https://voxxeddays.com/thessaloniki/" target="_blank" class="read-more">Event Website →</a>
                 </div>
             </div>
@@ -141,7 +147,7 @@
                     <div class="click-to-read">Read the story <span>+</span></div>
                 </summary>
                 <div class="card-story">
-                    <p>Starting back in 2016, Voxxed Days Thessaloniki has established itself as the premier tech hub of the Balkans. Year after year, it consistently hosts dozens of specialized sessions and unites hundreds of passionate software engineers. Celebrating its landmark 10th anniversary in 2026, its long-standing success proved the immense thirst for technological innovation in Northern Greece and set the standard for all subsequent events.</p>
+                    <p>Starting back in 2016, Voxxed Days Thessaloniki has established itself as the premier tech hub of the Balkans. Year after year, it consistently hosts dozens of specialized sessions and unites hundreds of passionate software engineers. Celebrating its landmark 10th anniversary in 2026, it returns next on October 21-23, 2027.</p>
                 </div>
             </details>
 
@@ -331,6 +337,15 @@
 
         <div class="card">
             <div class="card-body">
+                <span style="color: var(--primary-light); font-weight:700; font-size:0.85rem;">PRESS RELEASE | AFTER EVENT</span>
+                <h3 style="margin: 10px 0; color: var(--secondary); font-size: 1.4rem;">10 Years of Voxxed Days Thessaloniki</h3>
+                <p>Recapping the milestone 2026 anniversary edition that welcomed 750+ participants from 20 countries at the Vellidis Conference Center.</p>
+                <a href="press-release-thessaloniki.html" class="read-more">Read Full Release →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
                 <span style="color: var(--primary-light); font-weight:700; font-size:0.85rem;">EXTERNAL NEWS | AWARD</span>
                 <h3 style="margin: 10px 0; color: var(--secondary); font-size: 1.4rem;">Thessaloniki Ambassadors Awards 2025</h3>
                 <p>We are honored to be featured in the Thessaloniki Ambassadors Awards 2025 by the Thessaloniki Convention Bureau, celebrating our contribution to the city's vibrant conference ecosystem.</p>
@@ -353,15 +368,6 @@
                 <h3 style="margin: 10px 0; color: var(--secondary); font-size: 1.4rem;">Voxxed Days Crete: A Huge Success</h3>
                 <p>Highlights and key takeaways from our highly successful inaugural tech event held in Heraklion, Crete, this past September.</p>
                 <a href="press-release-crete.html" class="read-more">Read Full Release →</a>
-            </div>
-        </div>
-
-        <div class="card">
-            <div class="card-body" >
-                <span style="color: var(--primary-light); font-weight:700; font-size:0.85rem;">PRESS RELEASE | AFTER EVENT</span>
-                <h3 style="margin: 10px 0; color: var(--secondary); font-size: 1.4rem;">Voxxed Days Thessaloniki 2025</h3>
-                <p>Recapping the excitement, insights, and community spirit from the leading tech hub of the Balkans in Northern Greece.</p>
-                <a href="press-release-thessaloniki.html" class="read-more">Read Full Release →</a>
             </div>
         </div>
 
@@ -454,6 +460,6 @@
     </div>
 </div>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=4"></script>
 </body>
 </html>

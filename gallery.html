@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" href="./assets/logo.png?v=2">
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body class="bg-light">
 
@@ -20,7 +20,7 @@
         </a>
 
         <nav>
-            <a href="index.html#gallery" class="btn btn-primary-small" style="text-decoration: none;">&larr; Back to Home</a>
+            <a href="index.html#gallery" class="btn btn-primary-small" style="text-decoration: none;">← Back to Home</a>
         </nav>
 
     </div>
@@ -32,7 +32,13 @@
         <p>A journey through our past tech conferences. <strong>Click any image to zoom in!</strong></p>
     </div>
 
-    <h3 class="event-category-title">Devoxx Greece 2023 (55 Photos)</h3>
+    <h3 class="event-category-title">Voxxed Days Thessaloniki 2026 (31 Photos)</h3>
+    <div id="gallery-vdt26" class="gallery-grid"></div>
+
+    <h3 class="event-category-title" style="margin-top: 60px;">Devoxx Greece 2025 (29 Photos)</h3>
+    <div id="gallery-dxg25" class="gallery-grid"></div>
+
+    <h3 class="event-category-title" style="margin-top: 60px;">Devoxx Greece 2023 (55 Photos)</h3>
     <div id="gallery-dxg23" class="gallery-grid"></div>
 
     <h3 class="event-category-title" style="margin-top: 60px;">Voxxed Days Athens 2022 (33 Photos)</h3>
@@ -53,7 +59,7 @@
 </section>
 
 <div id="lightbox" class="lightbox">
-    <span class="close-lightbox">&times;</span>
+    <span class="close-lightbox">×</span>
     <a id="download-img" class="download-btn" href="#" download>
         <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -61,9 +67,9 @@
             <line x1="12" y1="15" x2="12" y2="3"></line>
         </svg>
     </a>
-    <span class="prev-lightbox">&#10094;</span>
+    <span class="prev-lightbox">❮</span>
     <img class="lightbox-content" id="lightbox-img" alt="Zoomed Image">
-    <span class="next-lightbox">&#10095;</span>
+    <span class="next-lightbox">❯</span>
 </div>
 
 <footer class="site-footer">
@@ -118,7 +124,7 @@
 
     </div>
     <div class="footer-bottom">
-        <p>&copy; 2026 SoftConf. All Rights Reserved. Designed by SoftConf Team.</p>
+        <p>© 2026 SoftConf. All Rights Reserved. Designed by SoftConf Team.</p>
     </div>
 </footer>
 
@@ -130,6 +136,6 @@
     </div>
 </div>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=3"></script>
 </body>
 </html>

@@ -1,5 +1,25 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+    // 0. MOBILE NAVIGATION MENU TOGGLE
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const navLinks = document.getElementById('nav-links');
+
+    if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('open', isOpen);
+            mobileMenuBtn.setAttribute('aria-expanded', isOpen);
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.classList.remove('open');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+    }
+
     // 1. SCROLL ANIMATION (Fade-In Effect)
     const fadeElements = document.querySelectorAll('.fade-in');
     const appearOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
@@ -49,6 +69,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const isGalleryPage = document.getElementById('lightbox');
     if (isGalleryPage) {
         const galleriesConfig = [
+            { containerId: 'gallery-vdt26', folder: 'VDT_2026', prefix: 'VDT26_', count: 31 },
+            { containerId: 'gallery-dxg25', folder: 'DXG_2025', prefix: 'DXG25_', count: 29 },
             { containerId: 'gallery-dxg23', folder: 'DXG_2023', prefix: 'DXG23_', count: 55 },
             { containerId: 'gallery-vda18', folder: 'VDA_2018', prefix: 'VDA18_', count: 48 },
             { containerId: 'gallery-vda19', folder: 'VDA_2019', prefix: 'VDA19_', count: 44 },
